@@ -1,0 +1,1038 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>IKOMA LOCAL BUSINESS HUB 2026 説明会 | 生駒で試す。生駒で育つ。</title>
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@300;400;500;700;900&family=Plus+Jakarta+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brand: {
+              green: '#1b4332',      /* 深い森のような生駒のグリーン */
+              lightgreen: '#e8f5e9', /* 優しいグリーンの背景 */
+              orange: '#e65f2b',     /* 挑戦・温もりを表すテラコッタオレンジ */
+              accent: '#f97316',     /* 活力のある明るいオレンジ */
+              dark: '#2d312e',       /* 視認性の高い墨色 */
+              beige: '#faf8f5'       /* 上品で落ち着いたベースベージュ */
+            }
+          },
+          fontFamily: {
+            sans: ['Noto Sans JP', 'Plus Jakarta Sans', 'sans-serif'],
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    /* スムーズスクロール */
+    html {
+      scroll-behavior: smooth;
+    }
+    /* アニメーション用 */
+    .fade-in {
+      animation: fadeIn 0.6s ease-out forwards;
+    }
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(10px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+</head>
+<body class="bg-brand-beige text-brand-dark font-sans leading-relaxed">
+
+  <!-- ヘッダー -->
+  <header class="sticky top-0 z-40 bg-white/90 backdrop-blur-md border-b border-stone-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+      <div class="flex flex-col">
+        <span class="text-xs font-bold tracking-widest text-brand-green">生駒市ローカルビジネス創出プログラム</span>
+        <span class="text-lg sm:text-xl font-extrabold tracking-tight text-brand-green">IKOMA LOCAL BUSINESS HUB 2026</span>
+      </div>
+      
+      <!-- デスクトップナビゲーション -->
+      <nav class="hidden md:flex space-x-8 items-center font-medium text-sm">
+        <a href="#about" class="text-stone-600 hover:text-brand-green transition">こんな方へ</a>
+        <a href="#goals" class="text-stone-600 hover:text-brand-green transition">目指すこと</a>
+        <a href="#speakers" class="text-stone-600 hover:text-brand-green transition">登壇者紹介</a>
+        <a href="#timeline" class="text-stone-600 hover:text-brand-green transition">当日の流れ</a>
+        <a href="#diagnosis" class="text-brand-orange hover:text-brand-accent transition font-bold">タイプ診断</a>
+        <button onclick="openModal()" class="bg-brand-green text-white px-5 py-2.5 rounded-full text-sm font-bold hover:bg-opacity-90 transition shadow-sm">
+          説明会に参加する
+        </button>
+      </nav>
+
+      <!-- モバイルメニュー用ボタン -->
+      <button onclick="toggleMobileMenu()" class="md:hidden p-2 text-stone-600 focus:outline-none" aria-label="メニューを開く">
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" id="menu-icon">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+        </svg>
+      </button>
+    </div>
+
+    <!-- モバイルメニュー -->
+    <div id="mobile-menu" class="hidden md:hidden bg-white border-b border-stone-200 px-4 py-4 space-y-3 transition-all duration-300">
+      <a href="#about" onclick="toggleMobileMenu()" class="block text-stone-700 hover:text-brand-green py-2 font-medium">こんな方へ</a>
+      <a href="#goals" onclick="toggleMobileMenu()" class="block text-stone-700 hover:text-brand-green py-2 font-medium">目指すこと</a>
+      <a href="#speakers" onclick="toggleMobileMenu()" class="block text-stone-700 hover:text-brand-green py-2 font-medium">登壇者紹介</a>
+      <a href="#timeline" onclick="toggleMobileMenu()" class="block text-stone-700 hover:text-brand-green py-2 font-medium">当日の流れ</a>
+      <a href="#diagnosis" onclick="toggleMobileMenu()" class="block text-brand-orange hover:text-brand-accent py-2 font-bold">あなたのタイプ診断</a>
+      <button onclick="toggleMobileMenu(); openModal();" class="w-full bg-brand-green text-white text-center py-3 rounded-lg font-bold hover:bg-opacity-90 transition">
+        説明会に参加する
+      </button>
+    </div>
+  </header>
+
+  <!-- メインヒーローセクション -->
+  <section class="relative overflow-hidden bg-gradient-to-br from-brand-lightgreen via-white to-brand-beige py-12 lg:py-20 border-b border-stone-100">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+        
+        <!-- 左：キャッチコピー・メッセージ -->
+        <div class="lg:col-span-7 space-y-6 text-center lg:text-left">
+          <div class="inline-flex items-center gap-2 bg-white border border-brand-green/20 px-4 py-1.5 rounded-full shadow-sm">
+            <span class="flex h-2 w-2 rounded-full bg-brand-orange animate-ping"></span>
+            <span class="text-xs sm:text-sm font-semibold text-brand-green tracking-wider">説明会・座談会 参加者募集中（無料・先着順）</span>
+          </div>
+
+          <h1 class="text-3xl sm:text-4xl lg:text-5xl font-black text-brand-green leading-tight tracking-tight">
+            生駒で試す。<br class="sm:hidden">生駒で育つ。<br>
+            <span class="block text-xl sm:text-2xl lg:text-3xl font-bold text-brand-orange mt-2">
+              大阪から30分。あなたのビジネスの実験場が、ここにある。
+            </span>
+          </h1>
+
+          <p class="text-base sm:text-lg text-stone-600 max-w-2xl mx-auto lg:mx-0">
+            平日の仕事帰りにふらっと情報収集。生駒市が本気で展開する創業・副業伴走プログラム「ILBH（アイ・エル・ビー・エイチ）」の2026年度説明会を開催！大阪在住の20代〜50代で、仕事と暮らしの新しいバランスを模索している皆様、ローカルでの第一歩を聞きに来ませんか？
+          </p>
+
+          <!-- 基本情報クイック表示 -->
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 max-w-lg mx-auto lg:mx-0 bg-white p-4 rounded-2xl border border-stone-200/60 shadow-sm text-left">
+            <div class="flex items-start gap-3">
+              <span class="p-2 bg-brand-lightgreen text-brand-green rounded-lg shrink-0">
+                <!-- 日程アイコン -->
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"/></svg>
+              </span>
+              <div>
+                <p class="text-xs text-stone-400 font-bold uppercase">日時</p>
+                <p class="text-sm font-bold text-stone-800">2026年7月8日(水)</p>
+                <p class="text-xs text-brand-orange font-bold">18:30〜20:00 (開場 18:15)</p>
+              </div>
+            </div>
+            <div class="flex items-start gap-3">
+              <span class="p-2 bg-orange-100 text-brand-orange rounded-lg shrink-0">
+                <!-- 場所アイコン -->
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+              </span>
+              <div>
+                <p class="text-xs text-stone-400 font-bold uppercase">会場</p>
+                <p class="text-sm font-bold text-stone-800">QUINTBRIDGE（京橋）</p>
+                <p class="text-xs text-stone-500 font-normal">大阪市都島区東野田町4丁目15-82<br>※オンライン（Zoom）同時配信</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- アクションエリア -->
+          <div class="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start pt-2">
+            <button onclick="openModal()" class="w-full sm:w-auto bg-brand-orange text-white text-base font-extrabold px-8 py-4 rounded-full shadow-lg hover:bg-brand-accent transform hover:-translate-y-0.5 transition duration-150 text-center">
+              説明会に申し込む（無料）
+            </button>
+            <a href="#diagnosis" class="w-full sm:w-auto bg-white border border-stone-300 text-stone-700 text-base font-bold px-8 py-4 rounded-full hover:bg-stone-50 transition text-center flex items-center justify-center gap-2">
+              自分に合うか10秒で診断する
+              <svg class="w-4 h-4 text-brand-orange" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- 右：アクセスマップイメージ -->
+        <div class="lg:col-span-5 flex justify-center">
+          <div class="relative w-full max-w-md bg-white p-6 rounded-3xl border border-stone-200/80 shadow-md">
+            <div class="text-center mb-4">
+              <span class="text-xs bg-stone-100 text-stone-600 font-bold px-3 py-1 rounded-full">大阪市内の中心で開催！</span>
+              <h3 class="text-lg font-bold text-brand-green mt-2">京橋駅近く QUINTBRIDGE</h3>
+            </div>
+            
+            <!-- 簡易路線・アクセスマップ（SVG） -->
+            <svg class="w-full h-56" viewBox="0 0 400 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <defs>
+                <pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse">
+                  <path d="M 20 0 L 0 0 0 20" fill="none" stroke="#f1f1f0" stroke-width="1"/>
+                </pattern>
+              </defs>
+              <rect width="100%" height="100%" fill="url(#grid)" rx="16" />
+
+              <!-- 近鉄けいはんな線・奈良線の路線ライン -->
+              <path d="M 50 100 Q 150 100, 200 130 T 350 130" stroke="#a3a3a3" stroke-width="4" stroke-dasharray="6,4" />
+              <path d="M 50 100 C 150 100, 200 60, 350 60" stroke="#ea580c" stroke-width="4" />
+
+              <!-- 会場：京橋 -->
+              <circle cx="50" cy="100" r="16" fill="#1b4332" />
+              <text x="50" y="104" fill="#ffffff" font-size="9" font-weight="bold" text-anchor="middle">会場</text>
+              <text x="50" y="132" fill="#e65f2b" font-size="12" font-weight="bold" text-anchor="middle">京橋</text>
+              <text x="50" y="148" fill="#444" font-size="9" text-anchor="middle">QUINTBRIDGE</text>
+
+              <!-- 生駒（いこま） -->
+              <circle cx="350" cy="60" r="18" fill="#e65f2b" />
+              <text x="350" y="64" fill="#ffffff" font-size="11" font-weight="bold" text-anchor="middle">生駒</text>
+              <text x="350" y="95" fill="#1b4332" font-size="12" font-weight="bold" text-anchor="middle">大阪から約30分</text>
+
+              <!-- 乗り換え・所要時間矢印 -->
+              <path d="M 80 85 Q 200 45, 320 55" stroke="#1b4332" stroke-width="2" marker-end="url(#arrow)" stroke-dasharray="2,2"/>
+              <rect x="150" y="24" width="100" height="24" rx="12" fill="#e8f5e9" stroke="#1b4332" stroke-width="1"/>
+              <text x="200" y="40" fill="#1b4332" font-size="10" font-weight="bold" text-anchor="middle">好アクセス・近鉄快速</text>
+            </svg>
+
+            <div class="mt-4 bg-brand-lightgreen/50 p-3 rounded-xl border border-brand-green/10 text-center">
+              <p class="text-xs text-brand-green font-medium">
+                「生駒市への移住を考えている」「二拠点、複業、将来的な創業の場所にしたい」そんな大阪都心部で働くアクティブ層に最適な立地での開催です。
+              </p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- こんな人に来てほしい Section -->
+  <section id="about" class="py-16 sm:py-24 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <div class="text-center max-w-3xl mx-auto mb-16 space-y-3">
+        <h2 class="text-xs font-bold uppercase tracking-widest text-brand-orange">Who we look for</h2>
+        <p class="text-3xl sm:text-4xl font-extrabold text-brand-green tracking-tight">
+          「生駒で試す」という選択肢を<br class="sm:hidden">あなたへ。
+        </p>
+        <div class="h-1 w-16 bg-brand-orange mx-auto rounded-full mt-4"></div>
+        <p class="text-stone-500 pt-2 text-sm sm:text-base">
+          私たちは、大規模な起業家だけを支援したいわけではありません。<br class="hidden sm:inline">
+          自分の生き方や暮らしに寄り添った、持続可能なアクションを歓迎します。
+        </p>
+      </div>
+
+      <!-- 3つの想いグリッド -->
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+        
+        <!-- 想い① -->
+        <div class="bg-brand-beige p-8 rounded-3xl border border-stone-200/50 hover:shadow-md transition-all duration-300 flex flex-col justify-between">
+          <div class="space-y-4">
+            <div class="w-12 h-12 bg-white rounded-2xl flex items-center justify-center text-brand-orange shadow-sm">
+              <!-- 自分らしさアイコン -->
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14.828 14.828a4 4 0 01-5.656 0M9 10h.01M15 10h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+            </div>
+            <span class="text-xs font-bold text-brand-orange tracking-widest block uppercase">Ideals 01</span>
+            <h3 class="text-xl font-bold text-brand-green">自分らしい独自のビジネスをしたい</h3>
+            <p class="text-stone-600 text-sm leading-relaxed">
+              自分のライフスタイルや能力・特技を生かして、自分らしく、小さく愛着の持てる仕事・プロダクトを起こしたい。
+            </p>
+          </div>
+          <div class="pt-6 border-t border-stone-200/60 mt-6 text-xs text-stone-500 font-bold">
+            #ライフスタイル起業 #特技を生かす #自分軸
+          </div>
+        </div>
+
+        <!-- 想い② -->
+        <div class="bg-brand-beige p-8 rounded-3xl border border-stone-200/50 hover:shadow-md transition-all duration-300 flex flex-col justify-between">
+          <div class="space-y-4">
+            <div class="w-12 h-12 bg-white rounded-2xl flex items-center justify-center text-brand-orange shadow-sm">
+              <!-- 暮らしと仕事アイコン -->
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6"/></svg>
+            </div>
+            <span class="text-xs font-bold text-brand-orange tracking-widest block uppercase">Ideals 02</span>
+            <h3 class="text-xl font-bold text-brand-green">仕事と暮らしを近づけたい</h3>
+            <p class="text-stone-600 text-sm leading-relaxed">
+              職場と住まいを近くし、満員電車や長距離通勤での過度な消耗から解放され、家族や地域の人たちと過ごす時間を増やしたい。
+            </p>
+          </div>
+          <div class="pt-6 border-t border-stone-200/60 mt-6 text-xs text-stone-500 font-bold">
+            #職住近接 #家族との時間 #ローカルライフ
+          </div>
+        </div>
+
+        <!-- 想い③ -->
+        <div class="bg-brand-beige p-8 rounded-3xl border border-stone-200/50 hover:shadow-md transition-all duration-300 flex flex-col justify-between">
+          <div class="space-y-4">
+            <div class="w-12 h-12 bg-white rounded-2xl flex items-center justify-center text-brand-orange shadow-sm">
+              <!-- 地域貢献アイコン -->
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4.354a4 4 0 110 5.292M15 21H3v-1a6 6 0 0112 0v1zm0 0h6v-1a6 6 0 00-9-5.197M13 7a4 4 0 11-8 0 4 4 0 018 0z"/></svg>
+            </div>
+            <span class="text-xs font-bold text-brand-orange tracking-widest block uppercase">Ideals 03</span>
+            <h3 class="text-xl font-bold text-brand-green">地域・社会に貢献できる仕事がしたい</h3>
+            <p class="text-stone-600 text-sm leading-relaxed">
+              地域や社会に深く密着し、自分の仕事を通じて「目の前で暮らす誰か」の役に立っているという確かな手応えを感じたい。
+            </p>
+          </div>
+          <div class="pt-6 border-t border-stone-200/60 mt-6 text-xs text-stone-500 font-bold">
+            #社会課題解決 #ローカル創生 #顔の見える関係
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ILBHが目指すこと（目的） Section -->
+  <section id="goals" class="py-16 sm:py-24 bg-brand-lightgreen/40 border-t border-stone-200/50">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <div class="text-center max-w-3xl mx-auto mb-16 space-y-3">
+        <h2 class="text-xs font-bold uppercase tracking-widest text-brand-green">Our Mission</h2>
+        <p class="text-3xl sm:text-4xl font-extrabold text-brand-green tracking-tight">
+          プログラムが目指す「生駒での仕事づくり」
+        </p>
+        <div class="h-1 w-16 bg-brand-green mx-auto rounded-full mt-4"></div>
+        <p class="text-stone-600 text-sm sm:text-base pt-2">
+          ただ起業件数を増やすのではなく、地元にしっかりと根付く。そして、生駒を自慢したくなるような事業の創出に、徹底的に伴走します。
+        </p>
+      </div>
+
+      <!-- 3つの創業支援目的 -->
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+        
+        <!-- 目的1 -->
+        <div class="bg-white p-8 rounded-3xl shadow-sm border border-brand-green/10 text-center flex flex-col justify-between">
+          <div class="space-y-4">
+            <div class="text-4xl">👥</div>
+            <h3 class="text-lg font-bold text-brand-green">地域の人を顧客にする事業</h3>
+            <p class="text-xs text-brand-orange font-bold">【身近な人を幸せにするビジネス】</p>
+            <p class="text-stone-600 text-sm leading-relaxed">
+              教育、産後ケア、暮らしの拠り所など、生駒に住む人々のリアルな困りごとやニーズに直接応える「顔の見える」事業づくりを後押し。
+            </p>
+          </div>
+          <p class="text-xs text-stone-400 mt-6 pt-4 border-t border-stone-100">例：算数数学教室、産後ケア施設</p>
+        </div>
+
+        <!-- 目的2 -->
+        <div class="bg-white p-8 rounded-3xl shadow-sm border border-brand-green/10 text-center flex flex-col justify-between">
+          <div class="space-y-4">
+            <div class="text-4xl">💼</div>
+            <h3 class="text-lg font-bold text-brand-green">地域の人を雇用する事業</h3>
+            <p class="text-xs text-brand-orange font-bold">【地元で働く豊かな雇用機会の創出】</p>
+            <p class="text-stone-600 text-sm leading-relaxed">
+              大阪などの大都市まで通わなくても、自分の暮らす街のなかでスキルを活かせる良質な雇用（スタッフや協力パートナー）を生み出す仕組みを支援。
+            </p>
+          </div>
+          <p class="text-xs text-stone-400 mt-6 pt-4 border-t border-stone-100">例：クリエイティブPR会社</p>
+        </div>
+
+        <!-- 目的3 -->
+        <div class="bg-white p-8 rounded-3xl shadow-sm border border-brand-green/10 text-center flex flex-col justify-between">
+          <div class="space-y-4">
+            <div class="text-4xl">🏡</div>
+            <h3 class="text-lg font-bold text-brand-green">地域に交流をつくる事業</h3>
+            <p class="text-xs text-brand-orange font-bold">【サードプレイス・新たなコミュニティ】</p>
+            <p class="text-stone-600 text-sm leading-relaxed">
+              住民と旅人、あるいはビジネスに興味がある多世代が、自然にまじわり語り合える場（古民家カフェや体験型ゲストハウス等）の設立を後押し。
+            </p>
+          </div>
+          <p class="text-xs text-stone-400 mt-6 pt-4 border-t border-stone-100">例：リノベーション古民家宿</p>
+        </div>
+
+      </div>
+
+      <div class="mt-12 bg-white/60 p-6 rounded-2xl border border-brand-green/10 text-center max-w-2xl mx-auto">
+        <p class="text-sm font-bold text-brand-green">「一人で挑む必要はありません」</p>
+        <p class="text-xs text-stone-500 mt-1 leading-relaxed">
+          生駒市がこれまでのプログラムを通じて培ってきたネットワークと、充実のメンター陣、そしてすでにローカルビジネスを成立させている卒業生コミュニティがあなたの挑戦を最初から最後まで伴走サポートします。
+        </p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- インタラクティブ診断セクション -->
+  <section id="diagnosis" class="py-16 sm:py-24 bg-gradient-to-br from-brand-green to-stone-900 text-white relative overflow-hidden">
+    <div class="absolute inset-0 opacity-10">
+      <svg class="w-full h-full" xmlns="http://www.w3.org/2000/svg">
+        <circle cx="10%" cy="10%" r="20%" fill="none" stroke="white" stroke-width="2" />
+        <circle cx="90%" cy="80%" r="30%" fill="none" stroke="white" stroke-width="2" />
+      </svg>
+    </div>
+
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+      <div class="text-center mb-10 space-y-2">
+        <span class="text-xs font-extrabold tracking-widest text-brand-accent bg-white/10 px-4 py-1 rounded-full uppercase">10-Second Assessment</span>
+        <h2 class="text-2xl sm:text-3xl font-extrabold">あなたにぴったりの関わり方は？</h2>
+        <p class="text-stone-300 text-sm sm:text-base">簡単な質問に答えて、あなたのペルソナタイプと最適なロールモデルを見つけましょう！</p>
+      </div>
+
+      <!-- 診断カード -->
+      <div class="bg-white text-stone-800 p-6 sm:p-10 rounded-3xl shadow-xl border border-white/10">
+        <div id="quiz-question-box">
+          <p class="text-xs text-brand-orange font-bold uppercase tracking-wider mb-2">診断スタート</p>
+          <h3 class="text-lg sm:text-xl font-bold mb-6 text-stone-900" id="quiz-title">一番あなたの心境に近いものを、以下から1つ選んでください。</h3>
+          
+          <div class="space-y-3" id="quiz-options">
+            <button onclick="selectPersona('A')" class="w-full text-left p-4 rounded-2xl border border-stone-200 hover:border-brand-orange hover:bg-orange-50/50 transition flex items-center justify-between group">
+              <span class="text-sm sm:text-base font-semibold text-stone-700 group-hover:text-stone-900">本業を続けながら、休日に少しずつ新しいことを試したい</span>
+              <span class="text-brand-orange">→</span>
+            </button>
+            <button onclick="selectPersona('B')" class="w-full text-left p-4 rounded-2xl border border-stone-200 hover:border-brand-orange hover:bg-orange-50/50 transition flex items-center justify-between group">
+              <span class="text-sm sm:text-base font-semibold text-stone-700 group-hover:text-stone-900">今の収入とは別で、副業として低リスクに仕事を始めたい</span>
+              <span class="text-brand-orange">→</span>
+            </button>
+            <button onclick="selectPersona('C')" class="w-full text-left p-4 rounded-2xl border border-stone-200 hover:border-brand-orange hover:bg-orange-50/50 transition flex items-center justify-between group">
+              <span class="text-sm sm:text-base font-semibold text-stone-700 group-hover:text-stone-900">自分が起業するより、新しい挑戦者を応援・サポートしたい</span>
+              <span class="text-brand-orange">→</span>
+            </button>
+            <button onclick="selectPersona('D')" class="w-full text-left p-4 rounded-2xl border border-stone-200 hover:border-brand-orange hover:bg-orange-50/50 transition flex items-center justify-between group">
+              <span class="text-sm sm:text-base font-semibold text-stone-700 group-hover:text-stone-900">一人で始めるのは不安。市の伴走支援を活用して安心安全にやりたい</span>
+              <span class="text-brand-orange">→</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- 診断結果表示ボックス -->
+        <div id="quiz-result-box" class="hidden space-y-6 fade-in">
+          <div class="p-4 bg-brand-lightgreen text-brand-green rounded-2xl flex items-center gap-3">
+            <span class="w-10 h-10 bg-white rounded-full flex items-center justify-center text-xl font-bold">🎉</span>
+            <div>
+              <p class="text-xs font-bold text-brand-green/80 uppercase">あなたにおすすめのタイプ</p>
+              <h4 class="text-lg font-bold" id="result-persona-name">タイプA：休日起業タイプ</h4>
+            </div>
+          </div>
+
+          <div class="space-y-4">
+            <h5 class="font-bold text-stone-900">診断アドバイス：</h5>
+            <p class="text-stone-600 text-sm leading-relaxed" id="result-description">
+              本業の安心感を維持しつつ、休日を有意義に使って新しいビジネスを展開していくことが合っています！ILBHでは「まず試す」ハードルを下げるノウハウと、最適な仲間が見つかります。
+            </p>
+            
+            <div class="border-t border-stone-200 pt-4">
+              <p class="text-xs font-bold text-stone-400 mb-2">特に関連のあるロールモデル（登壇者）</p>
+              <div class="flex items-center gap-4 bg-stone-50 p-4 rounded-2xl border border-stone-200">
+                <div class="w-12 h-12 bg-brand-orange text-white font-bold rounded-full flex items-center justify-center shrink-0 shadow-sm text-sm" id="result-speaker-avatar">
+                  迎
+                </div>
+                <div>
+                  <h6 class="font-extrabold text-stone-800 text-sm" id="result-speaker-name">迎谷 昌哉 さん</h6>
+                  <p class="text-xs text-stone-500" id="result-speaker-role">ILBH卒業生 / 鉄道会社勤務×中小企業診断士創業</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="flex flex-col sm:flex-row gap-3 pt-2">
+            <button onclick="openModal()" class="w-full sm:w-1/2 bg-brand-orange text-white font-bold py-3 px-6 rounded-xl hover:bg-brand-accent transition text-center shadow-md">
+              この話を聞きに説明会へ行く
+            </button>
+            <button onclick="resetQuiz()" class="w-full sm:w-1/2 bg-stone-100 hover:bg-stone-200 text-stone-700 font-bold py-3 px-6 rounded-xl transition">
+              もう一度診断する
+            </button>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- 登壇者紹介 Section -->
+  <section id="speakers" class="py-16 sm:py-24 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <div class="text-center max-w-3xl mx-auto mb-12 space-y-3">
+        <h2 class="text-xs font-bold uppercase tracking-widest text-brand-orange">Speakers</h2>
+        <p class="text-3xl sm:text-4xl font-extrabold text-brand-green tracking-tight">
+          生駒で活躍する、多才なプレゼンター
+        </p>
+        <div class="h-1 w-16 bg-brand-orange mx-auto rounded-full mt-4"></div>
+        <p class="text-stone-500 pt-2 text-sm sm:text-base">
+          市の副市長から、実際にパラレルキャリアを実現した卒業生、古民家再生の宿泊事業者まで。<br class="hidden sm:inline">
+          あなたの最初の一歩を手助けするメンバーが、京橋で本音を語ります。
+        </p>
+      </div>
+
+      <!-- 登壇者カテゴリタブ -->
+      <div class="flex justify-center space-x-2 mb-10 max-w-md mx-auto bg-stone-100 p-1.5 rounded-full border border-stone-200">
+        <button onclick="filterSpeakers('all')" id="tab-all" class="flex-1 py-2 px-4 rounded-full text-xs sm:text-sm font-bold bg-white text-brand-green shadow-sm transition">
+          全員
+        </button>
+        <button onclick="filterSpeakers('grad')" id="tab-grad" class="flex-1 py-2 px-4 rounded-full text-xs sm:text-sm font-bold text-stone-500 hover:text-stone-800 transition">
+          卒業生
+        </button>
+        <button onclick="filterSpeakers('local')" id="tab-local" class="flex-1 py-2 px-4 rounded-full text-xs sm:text-sm font-bold text-stone-500 hover:text-stone-800 transition">
+          行政・市内事業者
+        </button>
+      </div>
+
+      <!-- 登壇者グリッド -->
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8" id="speakers-grid">
+        
+        <!-- 1. 領家誠 -->
+        <div class="speaker-card bg-brand-beige rounded-3xl overflow-hidden border border-stone-200/60 shadow-sm flex flex-col justify-between" data-category="local">
+          <div>
+            <div class="p-6 bg-brand-green text-white relative">
+              <span class="absolute top-4 right-4 bg-white/20 text-white text-[10px] font-bold px-2 py-0.5 rounded">行政のプロ</span>
+              <div class="flex items-center gap-4">
+                <div class="w-14 h-14 bg-white/15 rounded-2xl flex items-center justify-center text-2xl shadow-inner font-extrabold text-brand-lightgreen">領</div>
+                <div>
+                  <h3 class="text-xl font-extrabold">領家 誠</h3>
+                  <p class="text-xs text-brand-lightgreen mt-0.5">生駒市 副市長</p>
+                </div>
+              </div>
+            </div>
+            <div class="p-6 space-y-4">
+              <p class="text-xs bg-brand-lightgreen text-brand-green font-bold px-3 py-1.5 rounded-lg inline-block">
+                「生駒市は、挑戦したい人を本気で応援します」
+              </p>
+              <p class="text-stone-600 text-sm leading-relaxed">
+                大阪府で中小企業支援や健康医療・オープンイノベーション推進などを手がけ、自治体初のビジネスマッチング事業やものづくり拠点「MOBIO」を立ち上げた立役者。2020年に生駒市「官民プロ人材公募」を経て、2024年11月に副市長就任。当日は、生駒市の創業支援の本気度を直々に語ります。
+              </p>
+            </div>
+          </div>
+          <div class="p-6 pt-0 border-t border-stone-200/50 flex items-center justify-between text-xs text-stone-500 mt-4">
+            <span>生駒市副市長 / 大阪府OB</span>
+            <span class="font-bold text-brand-orange">行政主導伴走支援</span>
+          </div>
+        </div>
+
+        <!-- 2. 迎谷昌哉 -->
+        <div class="speaker-card bg-brand-beige rounded-3xl overflow-hidden border border-stone-200/60 shadow-sm flex flex-col justify-between" data-category="grad">
+          <div>
+            <div class="p-6 bg-brand-orange text-white relative">
+              <span class="absolute top-4 right-4 bg-white/20 text-white text-[10px] font-bold px-2 py-0.5 rounded">ILBH2023 卒業</span>
+              <div class="flex items-center gap-4">
+                <div class="w-14 h-14 bg-white/15 rounded-2xl flex items-center justify-center text-2xl shadow-inner font-extrabold text-orange-200">迎</div>
+                <div>
+                  <h3 class="text-xl font-extrabold">迎谷 昌哉</h3>
+                  <p class="text-xs text-orange-100 mt-0.5">わかくさ経営コンサルティング 代表</p>
+                </div>
+              </div>
+            </div>
+            <div class="p-6 space-y-4">
+              <p class="text-xs bg-orange-50 text-brand-orange font-bold px-3 py-1.5 rounded-lg inline-block">
+                「やるかやらないかは自分次第」
+              </p>
+              <p class="text-stone-600 text-sm leading-relaxed">
+                関西圏の主要鉄道会社に勤務しながら「中小企業診断士」の国家資格を取得。2023年のILBH第1期に参画し、生駒市でコンサルタントとして複業創業を果たす。本業のフルフレックス制度を賢く活用し、複業・パラレルキャリアとして地域貢献と自らの新たな挑戦を両立させる背中を押してくれる存在。
+              </p>
+            </div>
+          </div>
+          <div class="p-6 pt-0 border-t border-stone-200/50 flex items-center justify-between text-xs text-stone-500 mt-4">
+            <span>鉄道会社社員 / 中小企業診断士</span>
+            <span class="font-bold text-brand-orange">会社員×複業起業</span>
+          </div>
+        </div>
+
+        <!-- 3. 新田修士 -->
+        <div class="speaker-card bg-brand-beige rounded-3xl overflow-hidden border border-stone-200/60 shadow-sm flex flex-col justify-between" data-category="grad">
+          <div>
+            <div class="p-6 bg-brand-orange text-white relative">
+              <span class="absolute top-4 right-4 bg-white/20 text-white text-[10px] font-bold px-2 py-0.5 rounded">ILBH2023 卒業</span>
+              <div class="flex items-center gap-4">
+                <div class="w-14 h-14 bg-white/15 rounded-2xl flex items-center justify-center text-2xl shadow-inner font-extrabold text-orange-200">新</div>
+                <div>
+                  <h3 class="text-xl font-extrabold">新田 修士</h3>
+                  <p class="text-xs text-orange-100 mt-0.5">算数・数学教室マスリバティ 代表</p>
+                </div>
+              </div>
+            </div>
+            <div class="p-6 space-y-4">
+              <p class="text-xs bg-orange-50 text-brand-orange font-bold px-3 py-1.5 rounded-lg inline-block">
+                「好きなこと × 地域のニーズで事業を作る」
+              </p>
+              <p class="text-stone-600 text-sm leading-relaxed">
+                大学・大学院で数理工学を修め、営業職を経て生駒市でILBHに参加。算数・数学が社会でいかに楽しく活用されているかを伝えるため、地域の子ども向け教室を事業化。集英社やJTBパブリッシング等からの書籍出版も手掛けるなど、ニッチな強みを地域貢献事業に昇華した好例。
+              </p>
+            </div>
+          </div>
+          <div class="p-6 pt-0 border-t border-stone-200/50 flex items-center justify-between text-xs text-stone-500 mt-4">
+            <span>数学教室マスリバティ代表 / 著者</span>
+            <span class="font-bold text-brand-orange">好きを仕事に</span>
+          </div>
+        </div>
+
+        <!-- 4. 中谷裕二良 -->
+        <div class="speaker-card bg-brand-beige rounded-3xl overflow-hidden border border-stone-200/60 shadow-sm flex flex-col justify-between" data-category="grad">
+          <div>
+            <div class="p-6 bg-brand-orange text-white relative">
+              <span class="absolute top-4 right-4 bg-white/20 text-white text-[10px] font-bold px-2 py-0.5 rounded">ILBH2024 卒業</span>
+              <div class="flex items-center gap-4">
+                <div class="w-14 h-14 bg-white/15 rounded-2xl flex items-center justify-center text-2xl shadow-inner font-extrabold text-orange-200">中</div>
+                <div>
+                  <h3 class="text-xl font-extrabold">中谷 裕二良</h3>
+                  <p class="text-xs text-orange-100 mt-0.5">株式会社チャンピオンシップス 代表取締役</p>
+                </div>
+              </div>
+            </div>
+            <div class="p-6 space-y-4">
+              <p class="text-xs bg-orange-50 text-brand-orange font-bold px-3 py-1.5 rounded-lg inline-block">
+                「地域で仕事をつくるというリアリティ」
+              </p>
+              <p class="text-stone-600 text-sm leading-relaxed">
+                生駒市を拠点に、高品質なWebデザイン・印刷・映像・PRクリエイティブを一気通貫で手がける。ILBH2024を通じて地元での事業提携や地域連携をさらに深化。コミュニティを活用して自社サービスを発展させた実務的なノウハウと、生駒でのクリエイティブ事業の可能性を語ります。
+              </p>
+            </div>
+          </div>
+          <div class="p-6 pt-0 border-t border-stone-200/50 flex items-center justify-between text-xs text-stone-500 mt-4">
+            <span>株式会社チャンピオンシップス代表</span>
+            <span class="font-bold text-brand-orange">ローカルクリエイティブ</span>
+          </div>
+        </div>
+
+        <!-- 5. 山本真貴子 -->
+        <div class="speaker-card bg-brand-beige rounded-3xl overflow-hidden border border-stone-200/60 shadow-sm flex flex-col justify-between" data-category="grad">
+          <div>
+            <div class="p-6 bg-brand-orange text-white relative">
+              <span class="absolute top-4 right-4 bg-white/20 text-white text-[10px] font-bold px-2 py-0.5 rounded">ILBH2025 卒業</span>
+              <div class="flex items-center gap-4">
+                <div class="w-14 h-14 bg-white/15 rounded-2xl flex items-center justify-center text-2xl shadow-inner font-extrabold text-orange-200">山</div>
+                <div>
+                  <h3 class="text-xl font-extrabold">山本 真貴子</h3>
+                  <p class="text-xs text-orange-100 mt-0.5">葉ノ月助産院 院長（株式会社icot代表）</p>
+                </div>
+              </div>
+            </div>
+            <div class="p-6 space-y-4">
+              <p class="text-xs bg-orange-50 text-brand-orange font-bold px-3 py-1.5 rounded-lg inline-block">
+                「育児の孤立に寄り添う、地域の居場所」
+              </p>
+              <p class="text-stone-600 text-sm leading-relaxed">
+                助産師・看護師として最前線で産婦人科に従事しながら、子育ての孤立という深刻な社会課題に対峙。2024年に生駒市でカフェラウンジを併設した画期的な産後ケア施設「葉ノ月助産院」を開設。ネスレ日本とのコラボ等、大手企業連携も果たした暮らし密着型ソーシャル創業のトップランナー。
+              </p>
+            </div>
+          </div>
+          <div class="p-6 pt-0 border-t border-stone-200/50 flex items-center justify-between text-xs text-stone-500 mt-4">
+            <span>助産師 / 葉ノ月助産院 院長</span>
+            <span class="font-bold text-brand-orange">ソーシャル起業 / 産後ケア</span>
+          </div>
+        </div>
+
+        <!-- 6. 上津原奈緒・江波美緒 -->
+        <div class="speaker-card bg-brand-beige rounded-3xl overflow-hidden border border-stone-200/60 shadow-sm flex flex-col justify-between" data-category="local">
+          <div>
+            <div class="p-6 bg-brand-green text-white relative">
+              <span class="absolute top-4 right-4 bg-white/20 text-white text-[10px] font-bold px-2 py-0.5 rounded">市内事業者</span>
+              <div class="flex items-center gap-4">
+                <div class="w-14 h-14 bg-white/15 rounded-2xl flex items-center justify-center text-2xl shadow-inner font-extrabold text-brand-lightgreen">旅</div>
+                <div>
+                  <h3 class="text-xl font-extrabold">上津原奈緒 / 江波美緒</h3>
+                  <p class="text-xs text-brand-lightgreen mt-0.5">natomi宿 共同オーナー</p>
+                </div>
+              </div>
+            </div>
+            <div class="p-6 space-y-4">
+              <p class="text-xs bg-brand-lightgreen text-brand-green font-bold px-3 py-1.5 rounded-lg inline-block">
+                「築80年の古民家を再生、地域の人が集う宿へ」
+              </p>
+              <p class="text-stone-600 text-sm leading-relaxed">
+                元地方公務員と元会社員の姉妹が脱サラ。生駒市の空き家活用プロジェクト「恋文不動産」との協働により、築80年以上の古民家を現代風にフルリノベーション。旅人も生駒市民も「暮らすように過ごせる」をテーマにした「natomi宿」をオープン。地域と共に歩む場所づくりのリアル。
+              </p>
+            </div>
+          </div>
+          <div class="p-6 pt-0 border-t border-stone-200/50 flex items-center justify-between text-xs text-stone-500 mt-4">
+            <span>古民家ゲストハウス「natomi宿」オーナー姉妹</span>
+            <span class="font-bold text-brand-orange">古民家再生 / 脱サラ姉妹</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- 当日の流れ Section -->
+  <section id="timeline" class="py-16 sm:py-24 bg-brand-beige border-t border-b border-stone-200/40">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <div class="text-center mb-16 space-y-3">
+        <span class="text-xs font-bold uppercase tracking-widest text-brand-orange">Schedule</span>
+        <h2 class="text-3xl font-extrabold text-brand-green tracking-tight">当日のタイムライン（全90分）</h2>
+        <div class="h-1 w-16 bg-brand-orange mx-auto rounded-full mt-3"></div>
+        <p class="text-stone-500 text-sm sm:text-base pt-2">限られた時間でリアリティのある生駒市の熱量を凝縮してお伝えします。</p>
+      </div>
+
+      <!-- タイムラインステップ -->
+      <div class="relative border-l-2 border-stone-300 ml-4 sm:ml-6 space-y-12">
+        
+        <!-- Step 1 -->
+        <div class="relative pl-8 sm:pl-10">
+          <span class="absolute -left-[13px] top-1.5 bg-brand-green text-white text-xs font-bold w-6 h-6 rounded-full flex items-center justify-center border-4 border-brand-beige">1</span>
+          <span class="text-xs font-bold text-brand-orange block mb-1">18:30 - 18:35 （5分）</span>
+          <h3 class="text-lg font-bold text-brand-green">オープニング ＆ 趣旨説明</h3>
+          <p class="text-stone-600 text-sm mt-1">
+            本日のアジェンダ説明と、大阪・京橋「QUINTBRIDGE」を会場に選んだ想い、説明会の趣旨について手短にお伝えします。
+          </p>
+        </div>
+
+        <!-- Step 2 -->
+        <div class="relative pl-8 sm:pl-10">
+          <span class="absolute -left-[13px] top-1.5 bg-brand-green text-white text-xs font-bold w-6 h-6 rounded-full flex items-center justify-center border-4 border-brand-beige">2</span>
+          <span class="text-xs font-bold text-brand-orange block mb-1">18:35 - 18:40 （5分）</span>
+          <h3 class="text-lg font-bold text-brand-green">生駒市からのメッセージ</h3>
+          <p class="text-stone-600 text-sm mt-1">
+            領家誠副市長より、市外での説明会開催に対する意義や、生駒市が「挑戦したいすべての人を本気で応援し、地域に根付くローカルビジネスをサポートする」熱意と背景をお話しします。
+          </p>
+        </div>
+
+        <!-- Step 3 -->
+        <div class="relative pl-8 sm:pl-10">
+          <span class="absolute -left-[13px] top-1.5 bg-brand-green text-white text-xs font-bold w-6 h-6 rounded-full flex items-center justify-center border-4 border-brand-beige">3</span>
+          <span class="text-xs font-bold text-brand-orange block mb-1">18:40 - 19:30 （50分）</span>
+          <h3 class="text-lg font-bold text-brand-green">トークセッション「生駒で試す。生駒で育つ。」</h3>
+          <p class="text-stone-600 text-sm mt-1 mb-3">
+            副市長、ILBH卒業生、そして市内事業者が「地域で仕事をつくり、人を雇用し、交流をつくるリアリティ」を本音ベースで語り合います。
+          </p>
+          <div class="bg-white p-4 rounded-xl border border-stone-200/50 space-y-2">
+            <div class="flex items-center gap-2 text-xs font-bold text-brand-orange">
+              <span class="bg-orange-100 px-2 py-0.5 rounded">司会進行</span>
+              <span>生駒市役所 商工観光課  岸本 氏</span>
+            </div>
+            <p class="text-xs text-stone-500 leading-relaxed">
+              <strong>登壇パネリスト：</strong>領家 誠（副市長）、迎谷 昌哉（2023卒）、新田 修士（2023卒）、中谷 裕二良（2024卒）、山本 真貴子（2025卒）、上津原 奈緒・江波 美緒（市内宿事業者）
+            </p>
+          </div>
+        </div>
+
+        <!-- Step 4 -->
+        <div class="relative pl-8 sm:pl-10">
+          <span class="absolute -left-[13px] top-1.5 bg-brand-green text-white text-xs font-bold w-6 h-6 rounded-full flex items-center justify-center border-4 border-brand-beige">4</span>
+          <span class="text-xs font-bold text-brand-orange block mb-1">19:30 - 19:45 （15分）</span>
+          <h3 class="text-lg font-bold text-brand-green">質疑応答 ＆ 個別相談</h3>
+          <p class="text-stone-600 text-sm mt-1">
+            会場参加の皆様、そしてオンライン配信を視聴中の皆様からの質問を双方向で受け付けます。「アイデア段階だけどOK？」「本業とのバランスは？」といった疑問をスッキリ解消させましょう。
+          </p>
+        </div>
+
+        <!-- Step 5 -->
+        <div class="relative pl-8 sm:pl-10">
+          <span class="absolute -left-[13px] top-1.5 bg-brand-green text-white text-xs font-bold w-6 h-6 rounded-full flex items-center justify-center border-4 border-brand-beige">5</span>
+          <span class="text-xs font-bold text-brand-orange block mb-1">19:45 - 19:55 （10分）</span>
+          <h3 class="text-lg font-bold text-brand-green">ILBH 2026 プログラム紹介 ＆ クロージング</h3>
+          <p class="text-stone-600 text-sm mt-1">
+            今年度の創業プログラム本編（ILBH2026）へのエントリー方法や、今後のスケジュールについてご案内します。
+          </p>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- よくある質問（FAQ） -->
+  <section class="py-16 sm:py-24 bg-white">
+    <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <div class="text-center mb-12 space-y-3">
+        <span class="text-xs font-bold uppercase tracking-widest text-brand-orange">FAQ</span>
+        <h2 class="text-3xl font-extrabold text-brand-green tracking-tight">よくあるご質問</h2>
+        <div class="h-1 w-16 bg-brand-orange mx-auto rounded-full mt-3"></div>
+      </div>
+
+      <div class="space-y-4">
+        
+        <!-- Q1 -->
+        <div class="border border-stone-200 rounded-2xl overflow-hidden bg-brand-beige">
+          <button onclick="toggleFaq(1)" class="w-full text-left p-5 font-bold text-brand-green flex justify-between items-center select-none">
+            <span>Q. まだ具体的なビジネスアイデアがないのですが、参加しても大丈夫ですか？</span>
+            <span class="text-brand-orange text-xl font-bold" id="faq-icon-1">+</span>
+          </button>
+          <div id="faq-ans-1" class="hidden p-5 pt-0 text-stone-600 text-sm border-t border-stone-200/50 leading-relaxed">
+            もちろん大歓迎です！むしろ「何かを始めてみたいけれど、具体的に何をすればいいか分からない」という状態の方にこそ、生駒市の事例やプログラムを知っていただく価値があります。お気軽にご参加ください。
+          </div>
+        </div>
+
+        <!-- Q2 -->
+        <div class="border border-stone-200 rounded-2xl overflow-hidden bg-brand-beige">
+          <button onclick="toggleFaq(2)" class="w-full text-left p-5 font-bold text-brand-green flex justify-between items-center select-none">
+            <span>Q. 現在生駒市以外に住んでいますが、説明会に参加可能ですか？</span>
+            <span class="text-brand-orange text-xl font-bold" id="faq-icon-2">+</span>
+          </button>
+          <div id="faq-ans-2" class="hidden p-5 pt-0 text-stone-600 text-sm border-t border-stone-200/50 leading-relaxed">
+            はい、生駒市外にお住まいの方でも歓迎します！今回の説明会は大阪（京橋）のQUINTBRIDGEで開催されるほか、オンライン配信も行います。「将来的に生駒で何か活動したい」「大阪からアクセスの良い生駒市での展開に興味がある」という方はぜひご参加ください。
+          </div>
+        </div>
+
+        <!-- Q3 -->
+        <div class="border border-stone-200 rounded-2xl overflow-hidden bg-brand-beige">
+          <button onclick="toggleFaq(3)" class="w-full text-left p-5 font-bold text-brand-green flex justify-between items-center select-none">
+            <span>Q. 参加費はかかりますか？服装の規定はありますか？</span>
+            <span class="text-brand-orange text-xl font-bold" id="faq-icon-3">+</span>
+          </button>
+          <div id="faq-ans-3" class="hidden p-5 pt-0 text-stone-600 text-sm border-t border-stone-200/50 leading-relaxed">
+            参加費は完全に【無料】です。服装も自由ですので、カジュアルな服装でお気軽にお越しください。
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ボトムCTA -->
+  <section class="py-16 sm:py-24 bg-gradient-to-br from-brand-lightgreen via-brand-beige to-white border-t border-stone-200/60 relative overflow-hidden">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center relative z-10 space-y-6">
+      <h2 class="text-3xl sm:text-4xl font-extrabold text-brand-green tracking-tight leading-tight">
+        生駒で「自分らしさ」と「つながり」を、<br>新しい仕事に変えてみませんか。
+      </h2>
+      <p class="text-stone-600 text-sm sm:text-base max-w-xl mx-auto">
+        一人で悩まずに、まずは「試せる」仲間と環境に出会う。
+        定員に達し次第受付を終了しますので、ぜひ今すぐ無料申込を。
+      </p>
+      
+      <div class="pt-4">
+        <button onclick="openModal()" class="inline-block bg-brand-orange text-white font-extrabold text-lg px-10 py-5 rounded-full shadow-xl hover:bg-brand-accent transform hover:-translate-y-0.5 transition duration-150">
+          今すぐ説明会への無料参加を申し込む
+        </button>
+      </div>
+
+      <p class="text-xs text-stone-400 font-bold">
+        ※申込完了後、自動返信メールにて詳細なアクセス方法（オンライン参加用URL含む）をお送りします。
+      </p>
+    </div>
+  </section>
+
+  <!-- フッター -->
+  <footer class="bg-brand-green text-stone-300 py-12 border-t border-brand-green/20">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col md:flex-row items-center justify-between gap-6 border-b border-white/10 pb-8">
+        <div>
+          <h2 class="text-lg font-bold text-white tracking-wider">IKOMA LOCAL BUSINESS HUB 2026</h2>
+          <p class="text-xs text-stone-400 mt-1">主催：生駒市（地域創生課） / 運営受託：株式会社チャンピオンシップス</p>
+        </div>
+        <div class="flex space-x-6 text-sm">
+          <a href="#about" class="hover:text-white transition">趣旨</a>
+          <a href="#goals" class="hover:text-white transition">目指すこと</a>
+          <a href="#speakers" class="hover:text-white transition">登壇者</a>
+          <a href="#timeline" class="hover:text-white transition">タイムライン</a>
+          <a href="#diagnosis" class="hover:text-white transition">適性診断</a>
+        </div>
+      </div>
+      <div class="flex flex-col sm:flex-row items-center justify-between gap-4 pt-8 text-xs text-stone-400">
+        <p>© 2026 IKOMA LOCAL BUSINESS HUB. All Rights Reserved.</p>
+        <p>生駒市は挑戦したいすべてのひとを本気で応援します。</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- 申込モーダル -->
+  <div id="apply-modal" class="hidden fixed inset-0 z-50 overflow-y-auto" aria-labelledby="modal-title" role="dialog" aria-modal="true">
+    <div class="flex items-center justify-center min-h-screen px-4 pt-4 pb-20 text-center sm:block sm:p-0">
+      <div class="fixed inset-0 bg-stone-900/60 backdrop-blur-sm transition-opacity" onclick="closeModal()"></div>
+
+      <span class="hidden sm:inline-block sm:align-middle sm:h-screen" aria-hidden="true">&#8203;</span>
+
+      <!-- モーダルコンテンツ -->
+      <div class="inline-block align-bottom bg-white rounded-3xl text-left overflow-hidden shadow-2xl transform transition-all sm:my-8 sm:align-middle sm:max-w-lg sm:w-full border border-stone-200">
+        
+        <div class="bg-brand-green text-white p-6 relative">
+          <button onclick="closeModal()" class="absolute top-4 right-4 text-white/80 hover:text-white focus:outline-none text-xl font-bold">
+            &times;
+          </button>
+          <span class="text-xs font-bold text-brand-lightgreen uppercase tracking-wider block">Reservation</span>
+          <h3 class="text-lg sm:text-xl font-extrabold" id="modal-title">説明会 参加申し込みフォーム</h3>
+          <p class="text-xs text-brand-lightgreen/80 mt-1">2026年7月8日(水) 18:30〜 開始分</p>
+        </div>
+
+        <!-- フォーム入力エリア -->
+        <form id="apply-form" onsubmit="handleFormSubmit(event)" class="p-6 space-y-4">
+          
+          <div>
+            <label class="block text-xs font-bold text-stone-500 uppercase tracking-wider mb-1">お名前 (必須)</label>
+            <input type="text" required placeholder="生駒 太郎" class="w-full px-4 py-3 rounded-xl border border-stone-200 focus:border-brand-orange focus:ring-1 focus:ring-brand-orange outline-none text-sm transition">
+          </div>
+
+          <div>
+            <label class="block text-xs font-bold text-stone-500 uppercase tracking-wider mb-1">メールアドレス (必須)</label>
+            <input type="email" required placeholder="ikoma.t@example.com" class="w-full px-4 py-3 rounded-xl border border-stone-200 focus:border-brand-orange focus:ring-1 focus:ring-brand-orange outline-none text-sm transition">
+          </div>
+
+          <div>
+            <label class="block text-xs font-bold text-stone-500 uppercase tracking-wider mb-1">参加方法 (必須)</label>
+            <div class="grid grid-cols-2 gap-3 mt-1">
+              <label class="flex items-center gap-2 p-3 rounded-xl border border-stone-200 hover:bg-stone-50 cursor-pointer text-sm">
+                <input type="radio" name="join_type" value="on-site" checked class="text-brand-orange focus:ring-brand-orange">
+                <span>会場参加（京橋）</span>
+              </label>
+              <label class="flex items-center gap-2 p-3 rounded-xl border border-stone-200 hover:bg-stone-50 cursor-pointer text-sm">
+                <input type="radio" name="join_type" value="online" class="text-brand-orange focus:ring-brand-orange">
+                <span>オンライン参加</span>
+              </label>
+            </div>
+          </div>
+
+          <div>
+            <label class="block text-xs font-bold text-stone-500 uppercase tracking-wider mb-1">現在のあなたの関心度</label>
+            <select class="w-full px-4 py-3 rounded-xl border border-stone-200 focus:border-brand-orange focus:ring-1 focus:ring-brand-orange outline-none text-sm transition bg-white">
+              <option value="A">本業を続けながら休日起業してみたい</option>
+              <option value="B">手堅く低リスクな副業を検討したい</option>
+              <option value="C">創業する人を支える側（支援者）になりたい</option>
+              <option value="D">市の強力な伴走支援に興味がある</option>
+              <option value="other">まだ何も決まっていないが興味がある</option>
+            </select>
+          </div>
+
+          <div>
+            <label class="block text-xs font-bold text-stone-500 uppercase tracking-wider mb-1">登壇者・事務局への事前質問（任意）</label>
+            <textarea placeholder="副業を始める上でのアドバイスがほしい、など" rows="3" class="w-full px-4 py-3 rounded-xl border border-stone-200 focus:border-brand-orange focus:ring-1 focus:ring-brand-orange outline-none text-sm transition"></textarea>
+          </div>
+
+          <!-- 同意 -->
+          <div class="flex items-start gap-2 pt-2">
+            <input type="checkbox" required id="privacy" class="mt-1 rounded text-brand-orange focus:ring-brand-orange">
+            <label for="privacy" class="text-xs text-stone-500 leading-normal">
+              個人情報の取り扱いおよび収集方針に同意の上、お申し込みください。いただいた内容はイベント当日の受付確認および本プログラムの運営目的にのみ厳重に使用します。
+            </label>
+          </div>
+
+          <button type="submit" class="w-full bg-brand-orange hover:bg-brand-accent text-white font-extrabold py-4 rounded-xl text-center shadow-lg transition duration-150 mt-4">
+            この内容で説明会に申し込む（無料）
+          </button>
+
+        </form>
+
+        <!-- 送信完了 -->
+        <div id="success-view" class="hidden p-8 text-center space-y-6 fade-in">
+          <div class="w-16 h-16 bg-brand-lightgreen text-brand-green rounded-full flex items-center justify-center text-3xl mx-auto shadow-sm">
+            ✓
+          </div>
+          <div class="space-y-2">
+            <h4 class="text-xl font-extrabold text-brand-green">お申し込みが完了しました！</h4>
+            <p class="text-stone-600 text-sm leading-relaxed">
+              ご記入いただいたメールアドレスへ当日のアクセス方法（会場アクセス、オンライン用ZOOMウェビナーURL含む）をお送りしました。当日お会いできることを楽しみにしております。
+            </p>
+          </div>
+          <button onclick="closeModal(); resetForm();" class="bg-stone-100 hover:bg-stone-200 text-stone-700 font-bold py-2.5 px-6 rounded-xl text-sm transition">
+            ウィンドウを閉じる
+          </button>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <script>
+    // モバイルメニューのトグル
+    function toggleMobileMenu() {
+      const menu = document.getElementById('mobile-menu');
+      menu.classList.toggle('hidden');
+    }
+
+    // 登壇者のフィルタリング
+    function filterSpeakers(category) {
+      const cards = document.querySelectorAll('.speaker-card');
+      const tabs = {
+        all: document.getElementById('tab-all'),
+        grad: document.getElementById('tab-grad'),
+        local: document.getElementById('tab-local')
+      };
+
+      Object.keys(tabs).forEach(key => {
+        if (key === category) {
+          tabs[key].classList.add('bg-white', 'text-brand-green', 'shadow-sm');
+          tabs[key].classList.remove('text-stone-500');
+        } else {
+          tabs[key].classList.remove('bg-white', 'text-brand-green', 'shadow-sm');
+          tabs[key].classList.add('text-stone-500');
+        }
+      });
+
+      cards.forEach(card => {
+        if (category === 'all' || card.getAttribute('data-category') === category) {
+          card.classList.remove('hidden');
+          card.classList.add('fade-in');
+        } else {
+          card.classList.add('hidden');
+          card.classList.remove('fade-in');
+        }
+      });
+    }
+
+    // 診断ロジック
+    const personaData = {
+      A: {
+        name: "休日起業タイプ",
+        desc: "本業での安定したキャリアをキープしながら、余暇や週末を有意義に使って新しいビジネスにチャレンジしたいあなた。いきなり会社を辞める必要はありません。まずは『休日、好きなことで小さく始めて試す』という安心・安全なアプローチから出発しましょう。今回の説明会では複業創業のリアルな話が刺さるはずです！",
+        speaker: "迎谷 昌哉 さん",
+        role: "ILBH2023卒業生 / 鉄道会社勤務×中小企業診断士として複業創業",
+        avatar: "迎"
+      },
+      B: {
+        name: "副業検討タイプ",
+        desc: "収入源をもう一本増やしたい、また自分の能力を本業以外の外部で試して価値にしたいあなた。生駒市の手厚い創業・副業伴走制度を活用することで、初期費用を極限まで抑えて『低リスク』で活動をスタートできます。説明会では好きなこととニーズを重ね合わせて独自のサービスを起ち上げた卒業生の話が参考になります。",
+        speaker: "新田 修士 さん",
+        role: "ILBH2023卒業生 / 算数・数学教室マスリバティ代表（著書複数）",
+        avatar: "新"
+      },
+      C: {
+        name: "支援者志向タイプ",
+        desc: "自分自身がプレイヤーとして起業すること以上に、他のチャレンジャー、クリエイター、創業者を支えるコミュニティ役やメンター、事業パートナーに魅力を感じるあなた。ローカルビジネスには強固な共創コミュニティが不可欠です。説明会では生駒市の創業エコシステム構築のキーマンたちとダイレクトに繋がることができます。",
+        speaker: "領家 誠 さん (副市長)",
+        role: "生駒市 副市長 / 元大阪府オープンイノベーション・スタートアップ起ち上げ責任者",
+        avatar: "領"
+      },
+      D: {
+        name: "伴走支援活用タイプ",
+        desc: "『やってみたいアイデアはあるけれど、一人ですべてやりきるのは不安』というあなた。創業期の孤独をなくす生駒市の伴走支援プログラムがもっともフィットします。地域との関わり合いを深めながら優しく育つローカルビジネスのノウハウを、先輩たちのリノベーション宿や助産院ケア施設の成功ストーリーから学べます。",
+        speaker: "上津原奈緒・江波美緒 さん",
+        role: "市内事業者 / 築80年の古民家を再生した旅と暮らしの「natomi宿」共同オーナー",
+        avatar: "旅"
+      }
+    };
+
+    function selectPersona(type) {
+      const qBox = document.getElementById('quiz-question-box');
+      const rBox = document.getElementById('quiz-result-box');
+      
+      const data = personaData[type];
+      
+      document.getElementById('result-persona-name').innerText = `タイプ${type}：${data.name}`;
+      document.getElementById('result-description').innerText = data.desc;
+      document.getElementById('result-speaker-avatar').innerText = data.avatar;
+      document.getElementById('result-speaker-name').innerText = data.speaker;
+      document.getElementById('result-speaker-role').innerText = data.role;
+
+      qBox.classList.add('hidden');
+      rBox.classList.remove('hidden');
+    }
+
+    function resetQuiz() {
+      document.getElementById('quiz-question-box').classList.remove('hidden');
+      document.getElementById('quiz-result-box').classList.add('hidden');
+    }
+
+    // FAQのトグル
+    function toggleFaq(id) {
+      const ans = document.getElementById(`faq-ans-${id}`);
+      const icon = document.getElementById(`faq-icon-${id}`);
+      
+      if (ans.classList.contains('hidden')) {
+        ans.classList.remove('hidden');
+        ans.classList.add('fade-in');
+        icon.innerText = '−';
+      } else {
+        ans.classList.add('hidden');
+        icon.innerText = '+';
+      }
+    }
+
+    // モーダルの開閉
+    function openModal() {
+      document.getElementById('apply-modal').classList.remove('hidden');
+      document.body.style.overflow = 'hidden';
+    }
+
+    function closeModal() {
+      document.getElementById('apply-modal').classList.add('hidden');
+      document.body.style.overflow = '';
+    }
+
+    // フォーム送信
+    function handleFormSubmit(event) {
+      event.preventDefault();
+      document.getElementById('apply-form').classList.add('hidden');
+      document.getElementById('success-view').classList.remove('hidden');
+    }
+
+    function resetForm() {
+      document.getElementById('apply-form').reset();
+      document.getElementById('apply-form').classList.remove('hidden');
+      document.getElementById('success-view').classList.add('hidden');
+    }
+  </script>
+</body>
+</html>
